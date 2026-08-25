@@ -319,6 +319,7 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 ## 👥 Autores
 
 - **Guilherme Vega** - *Desenvolvimento inicial* - [@guivega7](https://github.com/guivega7)
+- **Gabriel Pereira** - *Desenvolvimento* - [@Gabriel220221](https://github.com/Gabriel220221).
 
 ## 🙏 Agradecimentos
 
